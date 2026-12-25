@@ -362,8 +362,7 @@ call does not work, and what it means.
       the #cmd("PASSWORD") of its entry. Remember that passwords are read as
       upper case. An entry without #cmd("PASSWORD") expects an empty
       password, so a caller that sends one is refused.],
-    [#cmd("OFTP290W answered by id, not id"), or #cmd("OFTP290W partner
-      password does not match")], [You called, and the answer of the partner
+    [#cmd("OFTP290W answered by id, not id"), or #cmd("OFTP290W partner password does not match")], [You called, and the answer of the partner
       carries another Odette ID or password than your entry has. Compare
       #cmd("ODETTEID") and #cmd("PASSWORD") with the partner. If the entry has
       no #cmd("PASSWORD"), the partner must answer with an empty password.],

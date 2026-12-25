@@ -16,8 +16,7 @@ The utility runs in three ways.
 
 - As a TSO command: #cmd("OFTP command"). The answer is written to the
   terminal.
-- In a batch job with the command in the PARM string, #cmd("EXEC
-  PGM=OFTP,PARM='command'"). The answer goes to #cmd("SYSPRINT").
+- In a batch job with the command in the PARM string, #cmd("EXEC PGM=OFTP,PARM='command'"). The answer goes to #cmd("SYSPRINT").
 - In a batch job without PARM, with the commands in #cmd("SYSIN").
   The answer goes to #cmd("SYSPRINT").
 
