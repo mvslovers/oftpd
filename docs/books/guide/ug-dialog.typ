@@ -15,7 +15,7 @@ with the screens of a real session.
 - ISPF (the one of TK5 and MVS/CE) and the monitor, running, with #cmd("SVC=")
   in its settings (@ug-monitor).
 - A screen of more than 24 rows. The main menu and the send panel do not fit on
-  24. The panels are made for 43 rows (3278 or 3279 model 4) and use the width
+  24\. The panels are made for 43 rows (3278 or 3279 model 4) and use the width
   of a wider screen. On 24 rows the ISPF of TK5 does not say what is wrong\; it
   shows #cmd("ISPF SERVICE ERROR DISPLAY") with #cmd("SERVICE NAME DISPLAY") and
   #cmd("RETURN CODE 20"). Ask your 3270 emulator for model 4.
@@ -109,8 +109,7 @@ Option 5 is the quickest check that the dialog reaches the monitor.
 
 The panel shows the settings of the monitor, the number of sessions and
 partners, a count of the spool by state, and the version. If the dialog cannot
-reach the monitor, it shows the same answer as the utility, #cmd("OFTPD not
-reached: not running, or without SVC=") (@ug-monitor).
+reach the monitor, it shows the same answer as the utility, #cmd("OFTPD not reached: not running, or without SVC=") (@ug-monitor).
 
 == Sending a Data Set <dlg-send>
 
