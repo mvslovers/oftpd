@@ -17,7 +17,7 @@ When you are done, you have
 
 - the load modules in #cmd("OFTPD.LINKLIB"), installed by SMP;
 - the sample library #cmd("OFTPD.SAMPLIB") and the panel library
-  #cmd("OFTPD.ISPPLIB");
+  #cmd("OFTPD.ISPPLIB")\;
 - an authorized load library;
 - a spool;
 - your own copies of the settings, the partner table, the receive rules and the
