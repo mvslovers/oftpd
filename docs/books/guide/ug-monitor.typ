@@ -238,7 +238,7 @@ spool, and goes on at the next start. The log has the rest of the stop.
 
 #cmd("OFTP032P") says that the monitor gave the SVC entry back as it found it.
 When all is closed the monitor writes #cmd("OFTP003I") and ends with return code
-0.
+0\.
 
 If a session does not end, the monitor writes #cmd("OFTP096W") every minute and
 keeps waiting. As a last resort, CANCEL the started task. Its abend recovery
