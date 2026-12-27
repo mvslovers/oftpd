@@ -168,7 +168,7 @@ It replaces the prerelease 0.1.0-dev. The SMP function `TOFT100` deletes
   `OFTPD.LINKLIB`, the load library of an SMP installation, as the sample
   procedure and `OFTPBAT` do; it named `OFTPD.DEV.LINKLIB`, the library of
   development builds, which belongs on no production system.
-- OFTPD is built with libc370 2.28 (the C library) and cc370 1.6.3 (the
+- OFTPD is built with libc370 2.28 (the C library) and cc370 1.6.6 (the
   C compiler); these are the lowest levels OFTPD is built and tested with.
 
 ### Removed
