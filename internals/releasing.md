@@ -13,14 +13,20 @@ in the package.
 
 **The release is accepted on the package the CI builds, never on one built
 locally.** `release.yml` runs mbt's reusable `release3.yml`, which installs
-the newest mbt 3 release at the time of the run and packages with it. The
-pin `[toolchain] mbt = "3.0"` is satisfied by any 3.0.x, so an older local
-mbt does not switch and builds a package of its own. That is how it went
-wrong twice: the candidates were packaged locally by an mbt whose install
-job still ran the `ACCEPT`; the published packages (mbt 3.0.1,
-mvslovers/mbt#328) have an install job that ends after the `APPLY` and a
-separate accept job, `oftpd-<version>-accept.jcl` (job `OFTPDACC`: `GUARD`,
-`ACCEPT`, `CLEANUP`), and nobody had compared the guides with them.
+the newest mbt 3 release at the time of the run; that mbt switches to the
+version `[toolchain] mbt` names and packages with it. The pin is exact
+(`3.2.1`), so a local mbt of any other version switches too, unless
+`MBT_NO_SWITCH=1` is set, and a newer mbt reaches OFTPD only when the pin is
+raised. The workflow file itself is called `@main` and is not pinned.
+
+A pin that names only the minor version does not do this: `"3.0"` is
+satisfied by any 3.0.x, so an older local mbt does not switch and builds a
+package of its own. That is how it went wrong twice: the candidates were
+packaged locally by an mbt whose install job still ran the `ACCEPT`; the
+published packages (mbt 3.0.1, mvslovers/mbt#328) have an install job that
+ends after the `APPLY` and a separate accept job,
+`oftpd-<version>-accept.jcl` (job `OFTPDACC`: `GUARD`, `ACCEPT`,
+`CLEANUP`), and nobody had compared the guides with them.
 
 - What is measured for the release (first install, upgrade, removal, the
   guides, the release page) is the artefact of the release run
