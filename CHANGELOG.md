@@ -14,7 +14,9 @@ test systems, not for production use.
 
 It replaces the prerelease 0.1.0-dev. The SMP function `TOFT100` deletes
 `TOFT010`, so it installs over the prerelease; see "Upgrading" in
-`docs/installation.md`.
+`docs/installation.md`. After such an upgrade SMP refuses a `RESTORE` of
+`TOFT100`, even before the accept job has run: before the install job, take a
+copy of the libraries of OFTPD and of the SMP data sets, together.
 
 ### Added
 

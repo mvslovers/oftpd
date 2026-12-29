@@ -69,7 +69,11 @@ is not running.
   measured: `PURGE=NO` systems, a second run of the allocation job, the accept
   job when `TOFT100` is not applied (`NOTAPPL`) and after a `NOT SEL` apply,
   a system on which `RECEIVE` needs a `VOLUME`, the dummy function on an
-  upgraded system that is applied and not accepted.
+  upgraded system that is applied and not accepted. The release is packaged by
+  mbt 3.2.1 (#223): its jobs differ from the measured ones in comments and in
+  the `COND` of `APPLYCHK` and `APPLY`, which now name `RECV3` too. The guides
+  still say that a `RESTORE` works before the accept job, without saying that
+  this holds after a first install only.
 - Removal docs (`docs/uninstall.md`, `docs/books/guide/ug-remove.typ`, #175):
   the outputs under `docs/books/ex/ug-remove/` come from the locally built
   1.0.0-dev package. Run the jobs again against the 1.0.0 release and replace
